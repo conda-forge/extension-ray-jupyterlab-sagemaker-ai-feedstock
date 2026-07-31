@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.1"
+  version: "0.1.1"
 
 package:
   name: extension-ray-jupyterlab-sagemaker-ai
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/extension-ray-jupyterlab-sagemaker-ai/extension_ray_jupyterlab_sagemaker_ai-${{ version }}.tar.gz
-  sha256: 678596876b9ff953686f3ac6d4e6ae01130b951a7654dae16d3771392fdb39b6
+  sha256: 7debe6511b75c4560aff52da97458d4cad516b5f416189321d549338e60bae7c
 
 build:
   noarch: python
